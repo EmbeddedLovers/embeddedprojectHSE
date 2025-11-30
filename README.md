@@ -1,4 +1,4 @@
-# # Smart Irrigation System Project
+# Smart Irrigation System Project
 
 **Team Members:**
 * **Emir Çelik** (Department of Electrical & Electronics Engineering)
